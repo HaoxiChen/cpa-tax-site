@@ -1,0 +1,5 @@
+/chapters-taxation/* /chapters-taxation/:splat 200
+/content-taxation.json /content-taxation.json 200
+/courses.json /courses.json 200
+/api/* /api/:splat 200
+/*    /index.html   200

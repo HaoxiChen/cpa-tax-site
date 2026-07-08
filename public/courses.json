@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "default": "taxation",
+  "courses": [
+    {
+      "slug": "taxation",
+      "name": "Taxation",
+      "shortName": "TAX",
+      "status": "live",
+      "description": "Australian CPA Tax course (FY 2026-27). 14 modules, 121 chapters.",
+      "order": 1
+    },
+    {
+      "slug": "financial-reporting",
+      "name": "Financial Reporting",
+      "shortName": "FR",
+      "status": "coming-soon",
+      "description": "Australian CPA Financial Reporting & Accounting course.",
+      "order": 2
+    },
+    {
+      "slug": "audit",
+      "name": "Audit & Assurance",
+      "shortName": "AUDIT",
+      "status": "coming-soon",
+      "description": "Australian CPA Audit & Assurance course.",
+      "order": 3
+    },
+    {
+      "slug": "management-accounting",
+      "name": "Management Accounting",
+      "shortName": "MA",
+      "status": "coming-soon",
+      "description": "Australian CPA Management Accounting course.",
+      "order": 4
+    },
+    {
+      "slug": "ethics",
+      "name": "Ethics & Governance",
+      "shortName": "ETH",
+      "status": "coming-soon",
+      "description": "Australian CPA Ethics & Governance course.",
+      "order": 5
+    }
+  ]
+}

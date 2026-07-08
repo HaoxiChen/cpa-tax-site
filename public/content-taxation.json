@@ -1,0 +1,968 @@
+{
+  "generated": "2026-07-07T13:28:46.313Z",
+  "modules": 14,
+  "chapters": 121,
+  "title": "CPA Tax Australia — 2026-27 Study Guide",
+  "subtitle": "Australian CPA Tax Course · English",
+  "list": [
+    {
+      "id": 1,
+      "name": "Foundation of Income Tax",
+      "name_zh": "模块一 所得税基础",
+      "slug": "01-模块一-所得税基础",
+      "chapters": [
+        {
+          "number": "1.1",
+          "title": "所得税概述",
+          "title_en": "Overview of Income Tax",
+          "slug": "01-模块一-所得税基础/1.1-所得税概述",
+          "chapterSlug": "1.1-所得税概述"
+        },
+        {
+          "number": "1.2",
+          "title": "所得税的宪法基础",
+          "title_en": "Constitutional Basis of Income Tax",
+          "slug": "01-模块一-所得税基础/1.2-所得税的宪法基础",
+          "chapterSlug": "1.2-所得税的宪法基础"
+        },
+        {
+          "number": "1.3",
+          "title": "1936年所得税评估法第6条",
+          "title_en": "Section 6 of the Income Tax Assessment Act 1936",
+          "slug": "01-模块一-所得税基础/1.3-1936年所得税评估法第6条",
+          "chapterSlug": "1.3-1936年所得税评估法第6条"
+        },
+        {
+          "number": "1.4",
+          "title": "1997年所得税评估法第6条",
+          "title_en": "Section 6 of the Income Tax Assessment Act 1997",
+          "slug": "01-模块一-所得税基础/1.4-1997年所得税评估法第6条",
+          "chapterSlug": "1.4-1997年所得税评估法第6条"
+        },
+        {
+          "number": "1.5",
+          "title": "应税收入概念",
+          "title_en": "Taxable Income Concept",
+          "slug": "01-模块一-所得税基础/1.5-应税收入概念",
+          "chapterSlug": "1.5-应税收入概念"
+        },
+        {
+          "number": "1.6",
+          "title": "免税收入",
+          "title_en": "Exempt Income",
+          "slug": "01-模块一-所得税基础/1.6-免税收入",
+          "chapterSlug": "1.6-免税收入"
+        },
+        {
+          "number": "1.7",
+          "title": "非应税收入",
+          "title_en": "Non-Assessable Income",
+          "slug": "01-模块一-所得税基础/1.7-非应税收入",
+          "chapterSlug": "1.7-非应税收入"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Employee Benefits & Fringe Benefits Tax",
+      "name_zh": "模块二 员工福利与附加福利税",
+      "slug": "02-模块二-员工福利与附加福利税",
+      "chapters": [
+        {
+          "number": "2.1",
+          "title": "附加福利税概述",
+          "title_en": "Fringe Benefits Tax — Overview",
+          "slug": "02-模块二-员工福利与附加福利税/2.1-附加福利税概述",
+          "chapterSlug": "2.1-附加福利税概述"
+        },
+        {
+          "number": "2.2",
+          "title": "FBT法规框架",
+          "title_en": "FBT Legislative Framework",
+          "slug": "02-模块二-员工福利与附加福利税/2.2-FBT法规框架",
+          "chapterSlug": "2.2-FBT法规框架"
+        },
+        {
+          "number": "2.3",
+          "title": "附加福利类型",
+          "title_en": "Types of Fringe Benefits",
+          "slug": "02-模块二-员工福利与附加福利税/2.3-附加福利类型",
+          "chapterSlug": "2.3-附加福利类型"
+        },
+        {
+          "number": "2.4",
+          "title": "附带福利估值",
+          "title_en": "Valuation of Fringe Benefits",
+          "slug": "02-模块二-员工福利与附加福利税/2.4-附带福利估值",
+          "chapterSlug": "2.4-附带福利估值"
+        },
+        {
+          "number": "2.5",
+          "title": "FBT减免",
+          "title_en": "FBT Exemptions & Concessions",
+          "slug": "02-模块二-员工福利与附加福利税/2.5-FBT减免",
+          "chapterSlug": "2.5-FBT减免"
+        },
+        {
+          "number": "2.6",
+          "title": "FBT计算实务",
+          "title_en": "FBT Calculation Practice",
+          "slug": "02-模块二-员工福利与附加福利税/2.6-FBT计算实务",
+          "chapterSlug": "2.6-FBT计算实务"
+        },
+        {
+          "number": "2.7",
+          "title": "雇佣关系中的收入",
+          "title_en": "Income from Employment",
+          "slug": "02-模块二-员工福利与附加福利税/2.7-雇佣关系中的收入",
+          "chapterSlug": "2.7-雇佣关系中的收入"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Business Income",
+      "name_zh": "模块三 经营所得",
+      "slug": "03-模块三-经营所得",
+      "chapters": [
+        {
+          "number": "3.1",
+          "title": "经营所得概述",
+          "title_en": "Business Income — Overview",
+          "slug": "03-模块三-经营所得/3.1-经营所得概述",
+          "chapterSlug": "3.1-经营所得概述"
+        },
+        {
+          "number": "3.2",
+          "title": "现金收付制vs权责发生制",
+          "title_en": "Cash vs Accrual Basis (Cash vs Accrual Basis)",
+          "slug": "03-模块三-经营所得/3.2-现金收付制vs权责发生制",
+          "chapterSlug": "3.2-现金收付制vs权责发生制"
+        },
+        {
+          "number": "3.3",
+          "title": "收入确认时间",
+          "title_en": "Timing of Income Recognition",
+          "slug": "03-模块三-经营所得/3.3-收入确认时间",
+          "chapterSlug": "3.3-收入确认时间"
+        },
+        {
+          "number": "3.4",
+          "title": "分期收款",
+          "title_en": "Instalment Receipts",
+          "slug": "03-模块三-经营所得/3.4-分期收款",
+          "chapterSlug": "3.4-分期收款"
+        },
+        {
+          "number": "3.5",
+          "title": "债务催缴",
+          "title_en": "Debt Recovery",
+          "slug": "03-模块三-经营所得/3.5-债务催缴",
+          "chapterSlug": "3.5-债务催缴"
+        },
+        {
+          "number": "3.6",
+          "title": "循环交易",
+          "title_en": "Recurring Transactions",
+          "slug": "03-模块三-经营所得/3.6-循环交易",
+          "chapterSlug": "3.6-循环交易"
+        },
+        {
+          "number": "3.7",
+          "title": "特殊行业规则",
+          "title_en": "Specific Industry Rules",
+          "slug": "03-模块三-经营所得/3.7-特殊行业规则",
+          "chapterSlug": "3.7-特殊行业规则"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Deductions",
+      "name_zh": "模块四 扣除项目",
+      "slug": "04-模块四-扣除项目",
+      "chapters": [
+        {
+          "number": "4.1",
+          "title": "General-Deduction-Principles",
+          "title_en": "General Deduction Principles",
+          "slug": "04-模块四-扣除项目/4.1-General-Deduction-Principles",
+          "chapterSlug": "4.1-General-Deduction-Principles"
+        },
+        {
+          "number": "4.2",
+          "title": "经营性支出",
+          "title_en": "Business Expenditure (Section 8-1)",
+          "slug": "04-模块四-扣除项目/4.2-经营性支出",
+          "chapterSlug": "4.2-经营性支出"
+        },
+        {
+          "number": "4.3",
+          "title": "Capital-vs-Revenue-Expenditure",
+          "title_en": "Capital vs Revenue Expenditure",
+          "slug": "04-模块四-扣除项目/4.3-Capital-vs-Revenue-Expenditure",
+          "chapterSlug": "4.3-Capital-vs-Revenue-Expenditure"
+        },
+        {
+          "number": "4.4",
+          "title": "Specific-Deduction-Categories",
+          "title_en": "Specific Deduction Categories",
+          "slug": "04-模块四-扣除项目/4.4-Specific-Deduction-Categories",
+          "chapterSlug": "4.4-Specific-Deduction-Categories"
+        },
+        {
+          "number": "4.5",
+          "title": "Travel-Deductions",
+          "title_en": "Travel Deductions",
+          "slug": "04-模块四-扣除项目/4.5-Travel-Deductions",
+          "chapterSlug": "4.5-Travel-Deductions"
+        },
+        {
+          "number": "4.6",
+          "title": "餐费扣除",
+          "title_en": "Meal & Entertainment Deductions",
+          "slug": "04-模块四-扣除项目/4.6-餐费扣除",
+          "chapterSlug": "4.6-餐费扣除"
+        },
+        {
+          "number": "4.7",
+          "title": "Immediate-Asset-Write-off",
+          "title_en": "Immediate Asset Write-off",
+          "slug": "04-模块四-扣除项目/4.7-Immediate-Asset-Write-off",
+          "chapterSlug": "4.7-Immediate-Asset-Write-off"
+        },
+        {
+          "number": "4.8",
+          "title": "Locked-in-Assets",
+          "title_en": "Locked-in / Locked-out Assets",
+          "slug": "04-模块四-扣除项目/4.8-Locked-in-Assets",
+          "chapterSlug": "4.8-Locked-in-Assets"
+        },
+        {
+          "number": "4.9",
+          "title": "Non-Commercial-Losses",
+          "title_en": "Non-Commercial Losses (NCL Rules)",
+          "slug": "04-模块四-扣除项目/4.9-Non-Commercial-Losses",
+          "chapterSlug": "4.9-Non-Commercial-Losses"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Capital Gains Tax",
+      "name_zh": "模块五 资本利得税",
+      "slug": "05-模块五-资本利得税",
+      "chapters": [
+        {
+          "number": "5.1",
+          "title": "CGT概述",
+          "title_en": "CGT Overview (Capital Gains Tax — Overview)",
+          "slug": "05-模块五-资本利得税/5.1-CGT概述",
+          "chapterSlug": "5.1-CGT概述"
+        },
+        {
+          "number": "5.10",
+          "title": "Companies-Partnerships-and-CGT",
+          "title_en": "Companies, Partnerships & CGT",
+          "slug": "05-模块五-资本利得税/5.10-Companies-Partnerships-and-CGT",
+          "chapterSlug": "5.10-Companies-Partnerships-and-CGT"
+        },
+        {
+          "number": "5.2",
+          "title": "CGT事件",
+          "title_en": "CGT Events",
+          "slug": "05-模块五-资本利得税/5.2-CGT事件",
+          "chapterSlug": "5.2-CGT事件"
+        },
+        {
+          "number": "5.3",
+          "title": "资产识别",
+          "title_en": "Asset Identification",
+          "slug": "05-模块五-资本利得税/5.3-资产识别",
+          "chapterSlug": "5.3-资产识别"
+        },
+        {
+          "number": "5.4",
+          "title": "Cost-Base",
+          "title_en": "Cost Base",
+          "slug": "05-模块五-资本利得税/5.4-Cost-Base",
+          "chapterSlug": "5.4-Cost-Base"
+        },
+        {
+          "number": "5.5",
+          "title": "市场价值",
+          "title_en": "Market Value",
+          "slug": "05-模块五-资本利得税/5.5-市场价值",
+          "chapterSlug": "5.5-市场价值"
+        },
+        {
+          "number": "5.6",
+          "title": "Main-Residence-Exemption",
+          "title_en": "Main Residence Exemption",
+          "slug": "05-模块五-资本利得税/5.6-Main-Residence-Exemption",
+          "chapterSlug": "5.6-Main-Residence-Exemption"
+        },
+        {
+          "number": "5.7",
+          "title": "Small-Business-Concessions",
+          "title_en": "Small Business Concessions",
+          "slug": "05-模块五-资本利得税/5.7-Small-Business-Concessions",
+          "chapterSlug": "5.7-Small-Business-Concessions"
+        },
+        {
+          "number": "5.8",
+          "title": "CGT预扣",
+          "title_en": "CGT Withholding",
+          "slug": "05-模块五-资本利得税/5.8-CGT预扣",
+          "chapterSlug": "5.8-CGT预扣"
+        },
+        {
+          "number": "5.9",
+          "title": "信托与CGT",
+          "title_en": "Trusts & CGT",
+          "slug": "05-模块五-资本利得税/5.9-信托与CGT",
+          "chapterSlug": "5.9-信托与CGT"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Depreciation of Assets",
+      "name_zh": "模块六 资产折旧",
+      "slug": "06-模块六-资产折旧",
+      "chapters": [
+        {
+          "number": "6.1",
+          "title": "折旧概述",
+          "title_en": "Depreciation Overview",
+          "slug": "06-模块六-资产折旧/6.1-折旧概述",
+          "chapterSlug": "6.1-折旧概述"
+        },
+        {
+          "number": "6.2",
+          "title": "有效寿命",
+          "title_en": "Effective Life",
+          "slug": "06-模块六-资产折旧/6.2-有效寿命",
+          "chapterSlug": "6.2-有效寿命"
+        },
+        {
+          "number": "6.3",
+          "title": "资产分类",
+          "title_en": "Asset Classification",
+          "slug": "06-模块六-资产折旧/6.3-资产分类",
+          "chapterSlug": "6.3-资产分类"
+        },
+        {
+          "number": "6.4",
+          "title": "即时扣除",
+          "title_en": "Immediate Deduction (Section 40-25)",
+          "slug": "06-模块六-资产折旧/6.4-即时扣除",
+          "chapterSlug": "6.4-即时扣除"
+        },
+        {
+          "number": "6.5",
+          "title": "简化折旧",
+          "title_en": "Simplified Depreciation (Division 328)",
+          "slug": "06-模块六-资产折旧/6.5-简化折旧",
+          "chapterSlug": "6.5-简化折旧"
+        },
+        {
+          "number": "6.6",
+          "title": "余额递减法",
+          "title_en": "Diminishing Balance Method",
+          "slug": "06-模块六-资产折旧/6.6-余额递减法",
+          "chapterSlug": "6.6-余额递减法"
+        },
+        {
+          "number": "6.7",
+          "title": "直线法",
+          "title_en": "Straight-Line Method",
+          "slug": "06-模块六-资产折旧/6.7-直线法",
+          "chapterSlug": "6.7-直线法"
+        },
+        {
+          "number": "6.8",
+          "title": "调节规则",
+          "title_en": "Balancing Adjustments",
+          "slug": "06-模块六-资产折旧/6.8-调节规则",
+          "chapterSlug": "6.8-调节规则"
+        },
+        {
+          "number": "6.9",
+          "title": "租赁物业折旧",
+          "title_en": "Depreciation of Leased Property",
+          "slug": "06-模块六-资产折旧/6.9-租赁物业折旧",
+          "chapterSlug": "6.9-租赁物业折旧"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Partnerships & Trusts",
+      "name_zh": "模块七 合伙与信托",
+      "slug": "07-模块七-合伙与信托",
+      "chapters": [
+        {
+          "number": "7.1",
+          "title": "合伙企业税务",
+          "title_en": "Partnership Taxation",
+          "slug": "07-模块七-合伙与信托/7.1-合伙企业税务",
+          "chapterSlug": "7.1-合伙企业税务"
+        },
+        {
+          "number": "7.2",
+          "title": "合伙收入分配",
+          "title_en": "Partnership Income Distribution",
+          "slug": "07-模块七-合伙与信托/7.2-合伙收入分配",
+          "chapterSlug": "7.2-合伙收入分配"
+        },
+        {
+          "number": "7.3",
+          "title": "合伙损耗",
+          "title_en": "Partnership Losses",
+          "slug": "07-模块七-合伙与信托/7.3-合伙损耗",
+          "chapterSlug": "7.3-合伙损耗"
+        },
+        {
+          "number": "7.4",
+          "title": "信托税务",
+          "title_en": "Trust Taxation",
+          "slug": "07-模块七-合伙与信托/7.4-信托税务",
+          "chapterSlug": "7.4-信托税务"
+        },
+        {
+          "number": "7.5",
+          "title": "信托收入分配",
+          "title_en": "Trust Income Distribution",
+          "slug": "07-模块七-合伙与信托/7.5-信托收入分配",
+          "chapterSlug": "7.5-信托收入分配"
+        },
+        {
+          "number": "7.6",
+          "title": "信托损耗",
+          "title_en": "Trust Losses",
+          "slug": "07-模块七-合伙与信托/7.6-信托损耗",
+          "chapterSlug": "7.6-信托损耗"
+        },
+        {
+          "number": "7.7",
+          "title": "信托管理",
+          "title_en": "Trust Administration",
+          "slug": "07-模块七-合伙与信托/7.7-信托管理",
+          "chapterSlug": "7.7-信托管理"
+        },
+        {
+          "number": "7.8",
+          "title": "家族信托安排",
+          "title_en": "Family Trust Arrangements",
+          "slug": "07-模块七-合伙与信托/7.8-家族信托安排",
+          "chapterSlug": "7.8-家族信托安排"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Company Taxation",
+      "name_zh": "模块八 公司税务",
+      "slug": "08-模块八-公司税务",
+      "chapters": [
+        {
+          "number": "8.1",
+          "title": "Company-Tax-Rates",
+          "title_en": "Company Tax Rates",
+          "slug": "08-模块八-公司税务/8.1-Company-Tax-Rates",
+          "chapterSlug": "8.1-Company-Tax-Rates"
+        },
+        {
+          "number": "8.2",
+          "title": "小企业税率",
+          "title_en": "Small Business Tax Rates",
+          "slug": "08-模块八-公司税务/8.2-小企业税率",
+          "chapterSlug": "8.2-小企业税率"
+        },
+        {
+          "number": "8.3",
+          "title": "预缴税",
+          "title_en": "Pay As You Go (PAYG)",
+          "slug": "08-模块八-公司税务/8.3-预缴税",
+          "chapterSlug": "8.3-预缴税"
+        },
+        {
+          "number": "8.4",
+          "title": "公司亏损结转",
+          "title_en": "Company Tax Losses",
+          "slug": "08-模块八-公司税务/8.4-公司亏损结转",
+          "chapterSlug": "8.4-公司亏损结转"
+        },
+        {
+          "number": "8.5",
+          "title": "资本减免",
+          "title_en": "Capital Allowances (Capital Allowances for Companies)",
+          "slug": "08-模块八-公司税务/8.5-资本减免",
+          "chapterSlug": "8.5-资本减免"
+        },
+        {
+          "number": "8.6",
+          "title": "集团公司",
+          "title_en": "Corporate Groups",
+          "slug": "08-模块八-公司税务/8.6-集团公司",
+          "chapterSlug": "8.6-集团公司"
+        },
+        {
+          "number": "8.7",
+          "title": "关联交易",
+          "title_en": "Related Party Transactions",
+          "slug": "08-模块八-公司税务/8.7-关联交易",
+          "chapterSlug": "8.7-关联交易"
+        },
+        {
+          "number": "8.8",
+          "title": "利润分配",
+          "title_en": "Profit Distribution",
+          "slug": "08-模块八-公司税务/8.8-利润分配",
+          "chapterSlug": "8.8-利润分配"
+        },
+        {
+          "number": "8.9",
+          "title": "双重居民公司",
+          "title_en": "Dual Resident Companies",
+          "slug": "08-模块八-公司税务/8.9-双重居民公司",
+          "chapterSlug": "8.9-双重居民公司"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Goods & Services Tax (GST)",
+      "name_zh": "模块九 商品与服务税",
+      "slug": "09-模块九-商品与服务税",
+      "chapters": [
+        {
+          "number": "9.1",
+          "title": "GST Overview",
+          "title_en": "GST Overview (Goods and Services Tax Overview)",
+          "slug": "09-模块九-商品与服务税/9.1-GST Overview",
+          "chapterSlug": "9.1-GST Overview"
+        },
+        {
+          "number": "9.10",
+          "title": "特殊行业GST",
+          "title_en": "Special Industry GST",
+          "slug": "09-模块九-商品与服务税/9.10-特殊行业GST",
+          "chapterSlug": "9.10-特殊行业GST"
+        },
+        {
+          "number": "9.2",
+          "title": "GST Supplies",
+          "title_en": "GST Supplies (GST Scope)",
+          "slug": "09-模块九-商品与服务税/9.2-GST Supplies",
+          "chapterSlug": "9.2-GST Supplies"
+        },
+        {
+          "number": "9.3",
+          "title": "GST-Calculation",
+          "title_en": "GST Calculation (GST Calculation)",
+          "slug": "09-模块九-商品与服务税/9.3-GST-Calculation",
+          "chapterSlug": "9.3-GST-Calculation"
+        },
+        {
+          "number": "9.4",
+          "title": "注册与报告",
+          "title_en": "Registration and Reporting (GST Registration and Reporting)",
+          "slug": "09-模块九-商品与服务税/9.4-注册与报告",
+          "chapterSlug": "9.4-注册与报告"
+        },
+        {
+          "number": "9.5",
+          "title": "进项税抵免",
+          "title_en": "Input Tax Credits",
+          "slug": "09-模块九-商品与服务税/9.5-进项税抵免",
+          "chapterSlug": "9.5-进项税抵免"
+        },
+        {
+          "number": "9.6",
+          "title": "销售税",
+          "title_en": "Sales Tax",
+          "slug": "09-模块九-商品与服务税/9.6-销售税",
+          "chapterSlug": "9.6-销售税"
+        },
+        {
+          "number": "9.7",
+          "title": "进出口",
+          "title_en": "Imports and Exports (International Trade and GST)",
+          "slug": "09-模块九-商品与服务税/9.7-进出口",
+          "chapterSlug": "9.7-进出口"
+        },
+        {
+          "number": "9.8",
+          "title": "GST分类",
+          "title_en": "GST Classifications",
+          "slug": "09-模块九-商品与服务税/9.8-GST分类",
+          "chapterSlug": "9.8-GST分类"
+        },
+        {
+          "number": "9.9",
+          "title": "BAS报告",
+          "title_en": "BAS Reporting (Business Activity Statement Reporting)",
+          "slug": "09-模块九-商品与服务税/9.9-BAS报告",
+          "chapterSlug": "9.9-BAS报告"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Foreign Residents Taxation",
+      "name_zh": "模块十 外籍人士税务",
+      "slug": "10-模块十-外籍人士税务",
+      "chapters": [
+        {
+          "number": "10.1",
+          "title": "Foreign-Resident-Income-Tax",
+          "title_en": "Foreign Resident Income Tax",
+          "slug": "10-模块十-外籍人士税务/10.1-Foreign-Resident-Income-Tax",
+          "chapterSlug": "10.1-Foreign-Resident-Income-Tax"
+        },
+        {
+          "number": "10.2",
+          "title": "Temporary-Resident-Tax",
+          "title_en": "Temporary Resident Tax",
+          "slug": "10-模块十-外籍人士税务/10.2-Temporary-Resident-Tax",
+          "chapterSlug": "10.2-Temporary-Resident-Tax"
+        },
+        {
+          "number": "10.3",
+          "title": "Foreign-Income",
+          "title_en": "Foreign Income",
+          "slug": "10-模块十-外籍人士税务/10.3-Foreign-Income",
+          "chapterSlug": "10.3-Foreign-Income"
+        },
+        {
+          "number": "10.4",
+          "title": "外国税收抵免",
+          "title_en": "Foreign Tax Credits",
+          "slug": "10-模块十-外籍人士税务/10.4-外国税收抵免",
+          "chapterSlug": "10.4-外国税收抵免"
+        },
+        {
+          "number": "10.5",
+          "title": "跨国关联交易",
+          "title_en": "International Related Party Transactions",
+          "slug": "10-模块十-外籍人士税务/10.5-跨国关联交易",
+          "chapterSlug": "10.5-跨国关联交易"
+        },
+        {
+          "number": "10.6",
+          "title": "转让定价",
+          "title_en": "Transfer Pricing",
+          "slug": "10-模块十-外籍人士税务/10.6-转让定价",
+          "chapterSlug": "10.6-转让定价"
+        },
+        {
+          "number": "10.7",
+          "title": "跨国公司税务",
+          "title_en": "Multinational Tax Planning",
+          "slug": "10-模块十-外籍人士税务/10.7-跨国公司税务",
+          "chapterSlug": "10.7-跨国公司税务"
+        },
+        {
+          "number": "10.8",
+          "title": "外国投资",
+          "title_en": "Foreign Investment",
+          "slug": "10-模块十-外籍人士税务/10.8-外国投资",
+          "chapterSlug": "10.8-外国投资"
+        },
+        {
+          "number": "10.9",
+          "title": "离岸特别存款",
+          "title_en": "Offshore Special Deposits",
+          "slug": "10-模块十-外籍人士税务/10.9-离岸特别存款",
+          "chapterSlug": "10.9-离岸特别存款"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Tax Administration & Compliance",
+      "name_zh": "模块十一 税务管理与合规",
+      "slug": "11-模块十一-税务管理与合规",
+      "chapters": [
+        {
+          "number": "11.1",
+          "title": "自愿披露",
+          "title_en": "Voluntary Disclosure",
+          "slug": "11-模块十一-税务管理与合规/11.1-自愿披露",
+          "chapterSlug": "11.1-自愿披露"
+        },
+        {
+          "number": "11.10",
+          "title": "特定反避税规则",
+          "title_en": "Specific Anti-Avoidance Rules",
+          "slug": "11-模块十一-税务管理与合规/11.10-特定反避税规则",
+          "chapterSlug": "11.10-特定反避税规则"
+        },
+        {
+          "number": "11.11",
+          "title": "PartIVA",
+          "title_en": "Part IVA (General Anti-Avoidance in Detail)",
+          "slug": "11-模块十一-税务管理与合规/11.11-PartIVA",
+          "chapterSlug": "11.11-PartIVA"
+        },
+        {
+          "number": "11.2",
+          "title": "ATO权力",
+          "title_en": "ATO Powers",
+          "slug": "11-模块十一-税务管理与合规/11.2-ATO权力",
+          "chapterSlug": "11.2-ATO权力"
+        },
+        {
+          "number": "11.3",
+          "title": "审计与调查",
+          "title_en": "Audit and Investigation",
+          "slug": "11-模块十一-税务管理与合规/11.3-审计与调查",
+          "chapterSlug": "11.3-审计与调查"
+        },
+        {
+          "number": "11.4",
+          "title": "异议与上诉",
+          "title_en": "Objection and Appeal",
+          "slug": "11-模块十一-税务管理与合规/11.4-异议与上诉",
+          "chapterSlug": "11.4-异议与上诉"
+        },
+        {
+          "number": "11.5",
+          "title": "处罚与利息",
+          "title_en": "Penalties and Interest",
+          "slug": "11-模块十一-税务管理与合规/11.5-处罚与利息",
+          "chapterSlug": "11.5-处罚与利息"
+        },
+        {
+          "number": "11.6",
+          "title": "税收裁定制度",
+          "title_en": "Taxation Ruling System",
+          "slug": "11-模块十一-税务管理与合规/11.6-税收裁定制度",
+          "chapterSlug": "11.6-税收裁定制度"
+        },
+        {
+          "number": "11.7",
+          "title": "私人裁定",
+          "title_en": "Private Ruling",
+          "slug": "11-模块十一-税务管理与合规/11.7-私人裁定",
+          "chapterSlug": "11.7-私人裁定"
+        },
+        {
+          "number": "11.8",
+          "title": "税收协定",
+          "title_en": "Tax Treaties",
+          "slug": "11-模块十一-税务管理与合规/11.8-税收协定",
+          "chapterSlug": "11.8-税收协定"
+        },
+        {
+          "number": "11.9",
+          "title": "通用反避税规则",
+          "title_en": "General Anti-Avoidance Rules (GAAR)",
+          "slug": "11-模块十一-税务管理与合规/11.9-通用反避税规则",
+          "chapterSlug": "11.9-通用反避税规则"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Superannuation & Social Security",
+      "name_zh": "模块十二 养老金与社保",
+      "slug": "12-模块十二-养老金与社保",
+      "chapters": [
+        {
+          "number": "12.1",
+          "title": "养老金制度概述",
+          "title_en": "Superannuation System Overview",
+          "slug": "12-模块十二-养老金与社保/12.1-养老金制度概述",
+          "chapterSlug": "12.1-养老金制度概述"
+        },
+        {
+          "number": "12.2",
+          "title": "雇主缴款税务",
+          "title_en": "Employer Contribution Tax",
+          "slug": "12-模块十二-养老金与社保/12.2-雇主缴款税务",
+          "chapterSlug": "12.2-雇主缴款税务"
+        },
+        {
+          "number": "12.3",
+          "title": "个人缴款税务",
+          "title_en": "Personal Contribution Tax",
+          "slug": "12-模块十二-养老金与社保/12.3-个人缴款税务",
+          "chapterSlug": "12.3-个人缴款税务"
+        },
+        {
+          "number": "12.4",
+          "title": "养老金基金税务",
+          "title_en": "Superannuation Fund Taxation",
+          "slug": "12-模块十二-养老金与社保/12.4-养老金基金税务",
+          "chapterSlug": "12.4-养老金基金税务"
+        },
+        {
+          "number": "12.5",
+          "title": "养老金提取",
+          "title_en": "Superannuation Benefits — Access and Taxation",
+          "slug": "12-模块十二-养老金与社保/12.5-养老金提取",
+          "chapterSlug": "12.5-养老金提取"
+        },
+        {
+          "number": "12.6",
+          "title": "社会保障待遇",
+          "title_en": "Social Security Benefits",
+          "slug": "12-模块十二-养老金与社保/12.6-社会保障待遇",
+          "chapterSlug": "12.6-社会保障待遇"
+        },
+        {
+          "number": "12.7",
+          "title": "资产测试",
+          "title_en": "Asset Testing for Social Security Benefits",
+          "slug": "12-模块十二-养老金与社保/12.7-资产测试",
+          "chapterSlug": "12.7-资产测试"
+        },
+        {
+          "number": "12.8",
+          "title": "收入测试",
+          "title_en": "Income Testing for Social Security Benefits",
+          "slug": "12-模块十二-养老金与社保/12.8-收入测试",
+          "chapterSlug": "12.8-收入测试"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Tax Planning",
+      "name_zh": "模块十三 税务规划",
+      "slug": "13-模块十三-税务规划",
+      "chapters": [
+        {
+          "number": "13.1",
+          "title": "税务规划概述",
+          "title_en": "Tax Planning Overview",
+          "slug": "13-模块十三-税务规划/13.1-税务规划概述",
+          "chapterSlug": "13.1-税务规划概述"
+        },
+        {
+          "number": "13.2",
+          "title": "个人税务规划",
+          "title_en": "Personal Tax Planning",
+          "slug": "13-模块十三-税务规划/13.2-个人税务规划",
+          "chapterSlug": "13.2-个人税务规划"
+        },
+        {
+          "number": "13.3",
+          "title": "投资税务规划",
+          "title_en": "Investment Tax Planning",
+          "slug": "13-模块十三-税务规划/13.3-投资税务规划",
+          "chapterSlug": "13.3-投资税务规划"
+        },
+        {
+          "number": "13.4",
+          "title": "退休规划税务",
+          "title_en": "Retirement Tax Planning",
+          "slug": "13-模块十三-税务规划/13.4-退休规划税务",
+          "chapterSlug": "13.4-退休规划税务"
+        },
+        {
+          "number": "13.5",
+          "title": "房产投资税务",
+          "title_en": "Property Investment Tax",
+          "slug": "13-模块十三-税务规划/13.5-房产投资税务",
+          "chapterSlug": "13.5-房产投资税务"
+        },
+        {
+          "number": "13.6",
+          "title": "税务优惠利用",
+          "title_en": "Maximising Tax Concessions and Offsets",
+          "slug": "13-模块十三-税务规划/13.6-税务优惠利用",
+          "chapterSlug": "13.6-税务优惠利用"
+        },
+        {
+          "number": "13.7",
+          "title": "跨境税务规划",
+          "title_en": "Cross-Border Tax Planning",
+          "slug": "13-模块十三-税务规划/13.7-跨境税务规划",
+          "chapterSlug": "13.7-跨境税务规划"
+        },
+        {
+          "number": "13.8",
+          "title": "近期税法变化",
+          "title_en": "Recent Tax Law Changes",
+          "slug": "13-模块十三-税务规划/13.8-近期税法变化",
+          "chapterSlug": "13.8-近期税法变化"
+        },
+        {
+          "number": "13.9",
+          "title": "税务风险管理",
+          "title_en": "Tax Risk Management",
+          "slug": "13-模块十三-税务规划/13.9-税务风险管理",
+          "chapterSlug": "13.9-税务风险管理"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Comprehensive Case Studies",
+      "name_zh": "模块十四 综合案例",
+      "slug": "14-模块十四-综合案例",
+      "chapters": [
+        {
+          "number": "14.1",
+          "title": "个人纳税人案例",
+          "title_en": "Individual Taxpayer Case Study",
+          "slug": "14-模块十四-综合案例/14.1-个人纳税人案例",
+          "chapterSlug": "14.1-个人纳税人案例"
+        },
+        {
+          "number": "14.2",
+          "title": "个体经营者案例",
+          "title_en": "Sole Trader Case Study",
+          "slug": "14-模块十四-综合案例/14.2-个体经营者案例",
+          "chapterSlug": "14.2-个体经营者案例"
+        },
+        {
+          "number": "14.3",
+          "title": "合伙企业案例",
+          "title_en": "Partnership Case Study",
+          "slug": "14-模块十四-综合案例/14.3-合伙企业案例",
+          "chapterSlug": "14.3-合伙企业案例"
+        },
+        {
+          "number": "14.4",
+          "title": "信托案例",
+          "title_en": "Trust Case Study",
+          "slug": "14-模块十四-综合案例/14.4-信托案例",
+          "chapterSlug": "14.4-信托案例"
+        },
+        {
+          "number": "14.5",
+          "title": "公司案例",
+          "title_en": "Company Case Study",
+          "slug": "14-模块十四-综合案例/14.5-公司案例",
+          "chapterSlug": "14.5-公司案例"
+        },
+        {
+          "number": "14.6",
+          "title": "外籍人士案例",
+          "title_en": "Foreign Person Case Study",
+          "slug": "14-模块十四-综合案例/14.6-外籍人士案例",
+          "chapterSlug": "14.6-外籍人士案例"
+        },
+        {
+          "number": "14.7",
+          "title": "小生意案例",
+          "title_en": "Small Business Case Study",
+          "slug": "14-模块十四-综合案例/14.7-小生意案例",
+          "chapterSlug": "14.7-小生意案例"
+        },
+        {
+          "number": "14.8",
+          "title": "GST综合案例",
+          "title_en": "GST Comprehensive Case Study",
+          "slug": "14-模块十四-综合案例/14.8-GST综合案例",
+          "chapterSlug": "14.8-GST综合案例"
+        }
+      ]
+    }
+  ]
+}
